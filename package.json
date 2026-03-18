@@ -1,0 +1,1 @@
+{\n  "name": "kpop-binder-app",\n  "version": "1.0.0",\n  "description": "A K-Pop fan management app.",\n  "main": "index.js",\n  "scripts": {\n    "start": "node index.js"\n  },\n  "dependencies": {},\n  "devDependencies": {},\n  "author": "ChoiLoriChi",\n  "license": "MIT"\n}
